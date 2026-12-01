@@ -43,7 +43,7 @@ importers:
         version: 3.9.1
       cross-spawn:
         specifier: ^7.0.6
-        version: 7.0.6
+        version: 7.1.0
       dotenv:
         specifier: ^17.4.2
         version: 17.4.2
@@ -1020,8 +1020,8 @@ packages:
       typescript:
         optional: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.0:
+    resolution: {integrity: sha512-/PHUIV1x/hZLpJN8KmyV2aYkT8pll4RjQ59TmhwkL/9B4HdOtlBQ2pos6iB2cfVRzpGHk3HXlRa8sdVYrPjIYw==}
     engines: {node: '>= 8'}
 
   css-functions-list@3.3.3:
@@ -3157,7 +3157,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.0:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3864,7 +3864,7 @@ snapshots:
   npm-run-all2@8.0.4:
     dependencies:
       ansi-styles: 6.2.3
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.0
       memorystream: 0.3.1
       picomatch: 4.0.4
       pidtree: 0.6.0
