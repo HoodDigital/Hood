@@ -27,7 +27,7 @@
       Version="10.0.14"
     />
     <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="10.0.14" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.14" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
     <PackageReference
       Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation"
       Version="10.0.14"
